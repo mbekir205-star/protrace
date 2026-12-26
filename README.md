@@ -16,4 +16,3 @@ driver: vs + wdk, link `wdmsec.lib`, linker flag `/INTEGRITYCHECK`. vm only w/ `
 client:
 ```bat
 cl /std:c++20 /W4 /EHsc client\proctrace_cli.cpp /Fe:proctrace_cli.exe
->>>>>>> 5fc842d (Inital commit)
