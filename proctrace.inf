@@ -1,0 +1,49 @@
+; proctrace.inf
+[Version]
+Signature="$WINDOWS NT$"
+Class=System
+ClassGuid={4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider=%Mfg%
+DriverVer=09/18/2026,2.3.1.0
+CatalogFile=proctrace.cat
+PnpLockdown=1
+
+[DestinationDirs]
+DefaultDestDir=12
+
+[SourceDisksNames]
+1=%Disk%,,,""
+
+[SourceDisksFiles]
+proctrace.sys=1,,
+
+[DefaultInstall.NTamd64]
+OptionDesc=%SvcDesc%
+CopyFiles=PtFiles
+
+[DefaultInstall.NTamd64.Services]
+AddService=%SvcName%,,PtService
+
+[DefaultUninstall.NTamd64]
+LegacyUninstall=1
+DelFiles=PtFiles
+
+[DefaultUninstall.NTamd64.Services]
+DelService=%SvcName%,0x200
+
+[PtFiles]
+proctrace.sys
+
+[PtService]
+DisplayName=%SvcName%
+Description=%SvcDesc%
+ServiceBinary=%12%\proctrace.sys
+ServiceType=1
+StartType=3
+ErrorControl=1
+
+[Strings]
+Mfg="ProcTrace Local"
+Disk="ProcTrace Disk"
+SvcName="ProcTrace"
+SvcDesc="ProcTrace Telemetry Driver"

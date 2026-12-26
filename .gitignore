@@ -1,0 +1,43 @@
+# visual studio / msbuild
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+*.VC.db
+*.opendb
+*.sln.docstates
+ipch/
+
+# vs code
+.vscode/
+
+# build dirs
+x64/
+x86/
+ARM64/
+Debug/
+Release/
+build/
+out/
+
+# binaries, symbols, driver packaging
+*.sys
+*.exe
+*.dll
+*.lib
+*.obj
+*.exp
+*.pdb
+*.ilk
+*.map
+*.tlog
+*.lastbuildstate
+*.log
+*.cat
+*.cer
+*.pfx
+*.inf_loc
+
+# os junk
+Thumbs.db
+.DS_Store
