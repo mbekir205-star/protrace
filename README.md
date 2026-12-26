@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# protrace
-=======
 # proctrace
 
 tiny windows kernel telemetry driver + cpp viewer.
